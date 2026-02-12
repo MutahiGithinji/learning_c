@@ -1,0 +1,52 @@
+# Prerequisites
+*.d
+*.exe
+*.out
+*.app
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Dev-C++ Specific files (may include project/workspace files)
+*.dev
+*.layout
+
+# Project-specific files that can be regenerated
+# (e.g., resource files containing manifest/version info - use .rc files instead)
+
+# Temporary files and directories
+# If you have a dedicated build directory, ignore the whole folder:
+# build/
+# bin/
+# debug/
+# release/
+
+# OS-specific temporary files
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
