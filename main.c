@@ -1,7 +1,10 @@
 // C STUDY PROJECT (learning through coding exercises)
+
 #include <stdio.h>
 #include <math.h>
 #include <string.h>
+
+int denominator = 180;
 
 	// print statement (output: printf())
 void printStatement(){
@@ -160,8 +163,8 @@ int main(){
 //	basicDataTypes();
 //	userInputs();
 //	netSalaryCalculator();
-//	projectileCalculator();
-	gradeResults();
+	projectileCalculator();
+//	gradeResults();
 	
 	// ternminate program
 	return 0;
